@@ -1,0 +1,44 @@
+Metadata-Version: 2.4
+Name: nlp-features
+Version: 0.1.0
+Summary: NLP feature extraction using spaCy (POS tagging, semantic/syntactic complexity, lexical variation, similarity)
+License: MIT License
+        
+        Copyright (c) [2025] [Framingham Heart Study Brain Aging Program]
+        
+        Permission is hereby granted, free of charge, to any person obtaining a copy
+        of this software and associated documentation files (the "Software"), to deal
+        in the Software without restriction, including without limitation the rights
+        to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+        copies of the Software, and to permit persons to whom the Software is
+        furnished to do so, subject to the following conditions:
+        
+        The above copyright notice and this permission notice shall be included in all
+        copies or substantial portions of the Software.
+        
+        THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+        IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+        FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+        AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+        LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+        OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+        SOFTWARE.
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: spacy>=3.8
+Requires-Dist: pandas>=2.0
+Requires-Dist: openpyxl>=3.1
+Requires-Dist: textdescriptives>=2.8
+Requires-Dist: pyphen>=0.17
+Dynamic: license-file
+
+# Natural Language Processing
+This repository contains example workflows, READMEs, sample data, and [Docker](https://www.docker.com/) files that facilitate the usage of various open-source voice feature extraction packages, tools, datasets, and models for natural language processing.
+
+It is a part of a larger [toolkit](https://github.com/FHS-BAP/Voice-Feature-Extraction-Toolkit/) that was developed to support scientific research surrounding investigations of relationships between brain aging and voice features, although the extraction of voice features does have wider applicability. We invite others to please offer their questions, ideas, feedback, and improvements on this repository.
+
+## Overview
+| Name | Description |
+| - |-|
+| **spacy** | spaCy is an open-source Python library for Natural Language Processing. For example, spaCy supports the conversion of text into Doc objects, which come with various useful attributes. These attributes include parts-of-speech tagging, tokenization, and dependency parsing. These attributes can be used to extract linguistic features of interest from text. |

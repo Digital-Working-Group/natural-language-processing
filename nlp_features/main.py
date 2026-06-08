@@ -4,15 +4,15 @@ main entrypoint
 """
 from datetime import datetime
 import textdescriptives
-import pos_tagging as pos_t
-import semantic_complexity as sem_c
-import syntactic_complexity as syn_c
-import lexical_variation as lex_v
-import syntactic_errors as syn_e
-import lexical_repetition as lex_r
-import similarity as sim
+from . import pos_tagging as pos_t
+from . import semantic_complexity as sem_c
+from . import syntactic_complexity as syn_c
+from . import lexical_variation as lex_v
+from . import syntactic_errors as syn_e
+from . import lexical_repetition as lex_r
+from . import similarity as sim
 
-from nlp_utility import NLPUtil
+from .nlp_utility import NLPUtil
 
 def get_sample_files():
     """
