@@ -17,6 +17,12 @@ dependencies = [
     "pyphen>=0.17",
 ]
 
+[project.optional-dependencies]
+dev = [
+    "pre-commit>=3.7",
+    "detect-secrets>=1.5",
+]
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["nlp_features*"]

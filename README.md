@@ -7,3 +7,7 @@ It is a part of a larger [toolkit](https://github.com/FHS-BAP/Voice-Feature-Extr
 | Name | Description |
 | - |-|
 | **spacy** | spaCy is an open-source Python library for Natural Language Processing. For example, spaCy supports the conversion of text into Doc objects, which come with various useful attributes. These attributes include parts-of-speech tagging, tokenization, and dependency parsing. These attributes can be used to extract linguistic features of interest from text. |
+
+## Security
+
+This repository handles auth tokens (e.g. Hugging Face) and data derived from study participants. Pre-commit hooks (secret scanning + participant ID detection) run before every commit — see [SECURITY.md](SECURITY.md) for setup instructions and details.
