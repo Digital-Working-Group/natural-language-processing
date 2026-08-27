@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nlp-features"
+version = "0.1.0"
+description = "NLP feature extraction using spaCy (POS tagging, semantic/syntactic complexity, lexical variation, similarity)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "spacy>=3.8",
+    "pandas>=2.0",
+    "openpyxl>=3.1",
+    "textdescriptives>=2.8",
+    "pyphen>=0.17",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pre-commit>=3.7",
+    "detect-secrets>=1.5",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nlp_features*"]
+
+[tool.setuptools.package-data]
+nlp_features = [
+    "datasets/*.xlsx",
+    "datasets/*.txt",
+]

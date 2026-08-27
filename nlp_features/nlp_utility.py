@@ -4,7 +4,7 @@ Utility class to hold various attributes
 """
 from pathlib import Path
 import spacy
-from utility import json_save
+from .utility import json_save
 
 class NLPUtil:
     """
